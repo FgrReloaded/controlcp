@@ -1,6 +1,7 @@
 # controlcp
 
 This is a vibe coded app. @fgrreloaded
+Support for Android coming soon.
 
 Tiny LAN clipboard sync. Copy on one device, paste on another. Devices find
 each other automatically via mDNS when they're on the same Wi-Fi — no IPs to
@@ -89,12 +90,3 @@ CGO_ENABLED=0 GOOS=windows GOARCH=amd64 \
 `controlcp-windows.exe` with the `-secret ...` argument added to its target.
 Allow it on **private networks** when the firewall prompt appears.
 
-## Roadmap
-
-- [x] Mac ↔ Windows sync with discovery, encryption, loop prevention
-- [ ] Android app (Kotlin): receives automatically via foreground service;
-      sending requires a Quick Settings tile tap (Android 10+ blocks
-      background clipboard reads)
-- [ ] Image clipboard support (`FmtImage` is already available in the
-      clipboard library)
-- [ ] Clipboard history
